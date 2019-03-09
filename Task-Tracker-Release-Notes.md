@@ -1,13 +1,11 @@
 ## v1.0.0 (Feb 20, 2019 (initial release))
 
----
-
-## v1.1.0 (Mar XX, 2019 (next release))
+## v1.1.0 (Mar 09, 2019 (current release))
 ### Features:
 * Added better flow to edit forms
 	* Can now use the TAB key to change selected text-box
 	* All text inside a text-box will be selected when it gains focus
-	* If an input fails validation, its text-box will be automatically focussed
+	* If an input fails validation, its text-box will be automatically focused
 * Added time estimates to tasks
 	* Project/Story completion is now based on time estimates of tasks
 	* Project cards will now display the total project time and the remaining time of all tasks
