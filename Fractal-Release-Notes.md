@@ -1,5 +1,7 @@
 ## v1.0.0 (Feb 20, 2019 (initial release)) 
 
+---
+
 ## v1.1.0 (Mar XX, 2019 (next release))
 ### Features:
 * Added about page
