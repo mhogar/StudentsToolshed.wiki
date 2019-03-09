@@ -1,8 +1,6 @@
 ## v1.0.0 (Feb 20, 2019 (initial release)) 
 
----
-
-## v1.1.0 (Mar XX, 2019 (next release))
+## v1.1.0 (Mar 09, 2019 (current release))
 ### Features:
 * Added about page
 	* Contains info about the app and creator
